@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
 void vector_max() {
     std::vector<int> values;
     values.push_back(11);
@@ -26,32 +20,14 @@ void xor_checksum() {
     (void)checksum;
 }
 
-void sort_small() {
-    int values[4] = {9, 3, 7, 1};
-    for (int i = 0; i < 4; ++i) {
-        for (int j = i + 1; j < 4; ++j) {
-            if (values[j] < values[i]) {
-                int t = values[i];
-                values[i] = values[j];
-                values[j] = t;
-            }
-        }
-    }
-    (void)values[0];
-}
-
 extern "C" int placid_delta();
-extern "C" void frost_ripple();
-extern "C" void silver_ripple();
-extern "C" void subtle_kite();
+extern "C" void noble_ripple();
+extern "C" void gentle_beacon();
 
 int main() {
-    is_even();
     vector_max();
     xor_checksum();
-    sort_small();
-    frost_ripple();
-    silver_ripple();
-    subtle_kite();
+    noble_ripple();
+    gentle_beacon();
     return placid_delta();
 }
