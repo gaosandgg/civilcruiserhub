@@ -20,14 +20,36 @@ void xor_checksum() {
     (void)checksum;
 }
 
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
 extern "C" int placid_delta();
-extern "C" void noble_ripple();
-extern "C" void gentle_beacon();
+extern "C" void brisk_beacon();
+extern "C" void calm_meadow();
 
 int main() {
     vector_max();
     xor_checksum();
-    noble_ripple();
-    gentle_beacon();
+    is_even();
+    sort_small();
+    brisk_beacon();
+    calm_meadow();
     return placid_delta();
 }
